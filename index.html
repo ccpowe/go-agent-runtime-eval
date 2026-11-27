@@ -774,7 +774,7 @@ const CH = [
   ["e","独立复核",["Codex 与 Claude 子智能体按同一任务书从原始文件各自重算：确认 42/62、成本、名次、无重复计费","两份都指出一处出入：超时的 <code>schemelike-metacircular-eval</code> 实际 63/63 通过，初稿误写为失败（总分不变）"]],
  ]},
 {no:"6", date:"11-13", kind:"分析", title:"成本拆解：钱花在思考上，长尾没有原地打转",
- summary:"不花钱的离线分析：成本由什么构成、上下文里是什么、要不要设调用上限。",
+ summary:"离线分析：成本由什么构成、上下文里是什么、要不要设调用上限。",
  steps:[
   ["a","成本构成（第二次全量，官方价合计 $3.81）",null,`<div class="split-bar" style="margin-top:10px"><div style="flex:46;background:var(--accent)">思考 46%</div><div style="flex:27;background:#5f8fd6">缓存输入 27%</div><div style="flex:15;background:#8a6ad8">可见输出 15%</div><div style="flex:12;background:#7b8596">未缓存 12%</div></div><p class="ev">上下文的重复读入里，bash 结果占 40.8%，回传的历史思考占 38.9%。</p>`],
   ["a","长尾检查",["<span class='fact'>事实</span>没有原地打转：完全相同的 bash 命令重复率约 1%；失败的长任务是“做到一半”（如 <code>batched-eval-parity</code> 隐藏测试 1/5）","按任务中位数，我们的输入是榜单中位数的 0.74 倍；“我们 token 最多”是被少数长任务拉高的"]],
